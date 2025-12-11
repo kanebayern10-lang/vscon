@@ -1,0 +1,10 @@
+import random
+import string
+# char=[random.choice(string) for _ in range(20)]
+chars=string.ascii_letters+string.digits+string.punctuation +string.whitespace
+char=[random.choice(chars) for _ in range(20)]
+key=char.copy()
+random.shuffle(key)
+
+print(char)
+print(key)

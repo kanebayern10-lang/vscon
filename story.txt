@@ -1,0 +1,5 @@
+story = """
+At dawn in <place>, <name> woke up, flexed his <body_part>, and drank a cup of hot <drink>. 
+He wore his favorite <clothing> and grabbed his <weapon>. 
+With a loud grunt, he rode his <vehicle> into the <adjective> wild, ready to fight a <creature>.
+"""
